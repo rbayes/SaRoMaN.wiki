@@ -34,7 +34,7 @@ currently exists but with some expanded functionality:
 * python binding/control of entire (or partial) simulation cycle to
   streamline the user experience.
 
-List of external packages required;
+List of [external packages](https://github.com/rbayes/SaRoMaN/wiki/Build) required;
 * GENIE
 * GEANT4
 * RecPack
